@@ -13,3 +13,6 @@
 [submodule "plugins/dhies23.frame-fan-panel"]
 	path = plugins/dhies23.frame-fan-panel
 	url = https://github.com/dhies23/framely-plugin-frame-fan-panel.git
+[submodule "plugins/ume.umeframe-quick-panel"]
+	path = plugins/ume.umeframe-quick-panel
+	url = https://github.com/wszyzs/umeframe-quick-panel.git
